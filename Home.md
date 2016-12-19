@@ -1,3 +1,3 @@
 Welcome to the Redis_COM wiki!
 
-![VBA参照設定画面](images/VBA_References.png)
+![vba_references](https://cloud.githubusercontent.com/assets/9222089/21329816/06bcd2ce-c67e-11e6-81a3-062daff8b573.png)
